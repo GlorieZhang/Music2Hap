@@ -15,4 +15,5 @@ __pycache__/
 
 # Local backup of previous Git metadata
 /.git.backup-*/
+/.git.old-*/
 /.git-new/
